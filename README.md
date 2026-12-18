@@ -1,5 +1,8 @@
 # Player2 🎮
 
+[![Testes](https://github.com/Educofseal/Player2/actions/workflows/testes.yml/badge.svg)](https://github.com/Educofseal/Player2/actions/workflows/testes.yml)
+[![Demo web](https://github.com/Educofseal/Player2/actions/workflows/demo-web.yml/badge.svg)](https://github.com/Educofseal/Player2/actions/workflows/demo-web.yml)
+
 > *Encontre seu player 2: o app de matchmaking geek feito com grafos.*
 
 Interface estilo Tinder para conectar pessoas por interesses em comum, como anime, RPG, jogos, k-pop e programação. Por baixo dos cards e dos likes, roda um sistema de grafos com Dijkstra, BFS e DFS que decide quem você deveria conhecer.
